@@ -1,0 +1,10 @@
+package org.example.bootpo02.repo;
+
+import org.springframework.stereotype.Repository;
+
+@Repository
+public class StudentRepo {
+    public String getStudentData(){
+        return "Hello Motilal";
+    }
+}
